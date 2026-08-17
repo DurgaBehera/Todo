@@ -42,8 +42,8 @@ app.put("/completed",async function(req,res){
         })
         return;
     }
-    await todo.update({
-        _id=req.body.id
+    await todo.updateOne({
+        _id:req.body.id
     },{
         completed:true
     })

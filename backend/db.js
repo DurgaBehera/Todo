@@ -10,7 +10,7 @@ Todo{
 const mongoose=require("mongoose");
 require("dotenv").config();
 
-const db_url = process.env.MONGO_URI;
+const db_url = process.env.MONGO_URL;
 
 mongoose.connect(db_url);
 const todoSchema = mongoose.Schema({
