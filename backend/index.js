@@ -2,8 +2,12 @@ const express = require("express");
 const { createTodos,updateTodos } = require("./types");
 const app = express();
 const { todo } = require("./db")
+const cors =require("cors");
 
 app.use(express.json());
+app.use(cors({
+    origin:"http://localhost:5173"
+}));
 
 app.post("/todo",async function(req,res){
     const createPayload=req.body;
